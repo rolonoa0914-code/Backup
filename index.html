@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tetris - Neon Glassmorphism</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-wrapper">
+    <div class="panel left-panel glass-panel">
+      <div class="info-box">
+        <h2>SCORE</h2>
+        <div id="score" class="digital-value">0</div>
+      </div>
+      <div class="info-box">
+        <h2>LEVEL</h2>
+        <div id="level" class="digital-value">1</div>
+      </div>
+      <div class="info-box">
+        <h2>LINES</h2>
+        <div id="lines" class="digital-value">0</div>
+      </div>
+    </div>
+    
+    <div class="board-container glass-panel">
+      <canvas id="game-board" width="300" height="600"></canvas>
+      <div id="game-over-screen" class="overlay hidden">
+        <h2>GAME OVER</h2>
+        <p>Score: <span id="final-score">0</span></p>
+        <button id="restart-btn" class="neon-btn">PLAY AGAIN</button>
+      </div>
+      <div id="pause-screen" class="overlay hidden">
+        <h2>PAUSED</h2>
+      </div>
+    </div>
+
+    <div class="panel right-panel glass-panel">
+      <div class="info-box">
+        <h2>NEXT</h2>
+        <canvas id="next-piece" width="120" height="120"></canvas>
+      </div>
+      <div class="controls-info">
+        <h3>CONTROLS</h3>
+        <p><span>↑</span> Rotate</p>
+        <p><span>← →</span> Move</p>
+        <p><span>↓</span> Soft Drop</p>
+        <p><span>Space</span> Hard Drop</p>
+        <p><span>P</span> Pause</p>
+      </div>
+      <button id="start-btn" class="neon-btn">START GAME</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
