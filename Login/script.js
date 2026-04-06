@@ -66,6 +66,11 @@ document.addEventListener('DOMContentLoaded', () => {
             
             // 폭죽 효과 실행
             fireConfetti();
+            
+            // 폭죽 효과가 끝난 뒤(약 3.5초 후) 프로필 페이지로 리다이렉트
+            setTimeout(() => {
+                window.location.href = "../Profile/index.html";
+            }, 3500);
         }, 1000);
     });
 
